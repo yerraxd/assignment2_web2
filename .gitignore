@@ -1,0 +1,5 @@
+node_modules
+.env
+.postman
+postman/*
+!postman/assignment2.postman_collection.json

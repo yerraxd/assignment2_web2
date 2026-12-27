@@ -1,0 +1,12 @@
+{
+  "name": "assignment2-orynbassarov",
+  "version": "1.0.0",
+  "description": "Contacts API built with Express in an MVC structure",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Yerassyl Orynbassarov",
+  "license": "ISC"
+}
