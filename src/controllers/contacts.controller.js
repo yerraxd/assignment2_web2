@@ -17,4 +17,26 @@ async function getOne(req, res) {
   res.json({ data: contact });
 }
 
-module.exports = { getAll, getOne };
+async function create(req, res) {
+  const contact = await contactsModel.create(req.body);
+  res.set('Location', `/api/contacts/${contact.id}`);
+  res.status(201).json({ data: contact });
+}
+
+async function replace(req, res) {
+  const contact = await contactsModel.replace(req.params.id, req.body);
+  if (!contact) {
+    return sendNotFound(res);
+  }
+  res.json({ data: contact });
+}
+
+async function update(req, res) {
+  const contact = await contactsModel.update(req.params.id, req.body);
+  if (!contact) {
+    return sendNotFound(res);
+  }
+  res.json({ data: contact });
+}
+
+module.exports = { getAll, getOne, create, replace, update };
