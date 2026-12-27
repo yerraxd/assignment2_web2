@@ -4,6 +4,7 @@ const logger = require('./middleware/logger');
 const infoRoutes = require('./routes/info.routes');
 const contactsRoutes = require('./routes/contacts.routes');
 const notFound = require('./middleware/notFound');
+const errorHandler = require('./middleware/errorHandler');
 
 const app = express();
 
@@ -15,5 +16,6 @@ app.use('/', infoRoutes);
 app.use('/api/contacts', contactsRoutes);
 
 app.use(notFound);
+app.use(errorHandler);
 
 module.exports = app;
