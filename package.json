@@ -8,5 +8,8 @@
     "dev": "node --watch src/server.js"
   },
   "author": "Yerassyl Orynbassarov",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
