@@ -39,4 +39,12 @@ async function update(req, res) {
   res.json({ data: contact });
 }
 
-module.exports = { getAll, getOne, create, replace, update };
+async function remove(req, res) {
+  const removed = await contactsModel.remove(req.params.id);
+  if (!removed) {
+    return sendNotFound(res);
+  }
+  res.status(204).end();
+}
+
+module.exports = { getAll, getOne, create, replace, update, remove };

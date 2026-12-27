@@ -11,6 +11,7 @@ router.route('/')
 router.route('/:id')
   .get(controller.getOne)
   .put(validate(), controller.replace)
-  .patch(validate({ partial: true }), controller.update);
+  .patch(validate({ partial: true }), controller.update)
+  .delete(controller.remove);
 
 module.exports = router;
