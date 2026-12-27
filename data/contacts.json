@@ -43,23 +43,5 @@
     "group": "family",
     "createdAt": "2026-12-20T08:25:00.000Z",
     "updatedAt": "2026-12-20T08:25:00.000Z"
-  },
-  {
-    "id": "da46267e-362e-45ad-9c9c-7c8aba1a906e",
-    "name": "Test",
-    "email": "e3d@mail.ru",
-    "phone": "+77472326419",
-    "group": "family",
-    "createdAt": "2026-12-25T06:38:20.783Z",
-    "updatedAt": "2026-12-25T06:38:20.783Z"
-  },
-  {
-    "id": "95528c50-cc42-4db7-94cb-90e83100ced2",
-    "name": "Test1",
-    "email": "e3d@mail.ru",
-    "phone": "+77472326419",
-    "group": "family",
-    "createdAt": "2026-12-25T07:59:22.092Z",
-    "updatedAt": "2026-12-25T07:59:49.644Z"
   }
 ]
