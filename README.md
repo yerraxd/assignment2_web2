@@ -34,3 +34,7 @@ A request goes through the request ID, logger and `express.json()` middleware. T
 - One manual routing function: `express.Router()`.
 - `writeHead` and `JSON.stringify`: `res.status().json()`.
 - Catching async errors in every handler: Express 5 forwards them automatically.
+
+AI assistance and assignment 1 was used to generate the sample contact data in `data/contacts.json` and to prepare the Postman collection for API testing.
+
+The generated materials were reviewed and used as supporting resources for testing the application.
